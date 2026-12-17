@@ -1,6 +1,6 @@
 # Links
 
-## Links a google sheets
+## Link a google sheets
 
 https://docs.google.com/spreadsheets/d/1rs4k4rknTwpbi_ALCq3-zrkcHFJhYZWfMfArN2loq8c/edit?usp=sharing
 
